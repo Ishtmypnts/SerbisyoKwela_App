@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="button_bias_medium">0.5</fraction>
+    <fraction name="button_bias_m_medium">0.270</fraction>
+    <fraction name="button_bias_u_medium">0.6</fraction>
+    <fraction name="button_bias_S_small">0</fraction>
+    <fraction name="button_bias_XS_small">0.05</fraction>
+    <fraction name="button_bias_x_small">0.1</fraction>
+    <fraction name="button_bias_UX_small">0.150</fraction>
+    <fraction name="button_bias_xx_small">0.03</fraction>
+    <fraction name="button_bias_small">0.2</fraction>
+    <fraction name="button_bias_u_small">0.4</fraction>
+    <fraction name="button_bias_uu_small">0.450</fraction>
+    <fraction name="button_bias_mild">0.7</fraction>
+    <fraction name="button_bias_mild2">0.750</fraction>
+    <fraction name="button_bias_large">0.8</fraction>
+    <fraction name="button_bias_u_large">0.9</fraction>
+    <fraction name="button_bias_x_large">1.0</fraction>
+
+    <fraction name="image_bias_medium">0.3</fraction>
+    <fraction name="image_bias_large">0.320</fraction>
+    <fraction name="image_bias_x_large">0.350</fraction>
+    <fraction name="image_bias_small">0.250</fraction>
+    <fraction name="image_bias_x_small">0.200</fraction>
+
+    <fraction name="button_bias_large2">0.850</fraction>
+    <fraction name="button_bias_large3">0.875</fraction>
+    <fraction name="button_bias_u_large2">0.965</fraction>
+
+</resources>

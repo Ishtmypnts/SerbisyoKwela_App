@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994306466136",
+    "project_id": "serbisyokwela",
+    "storage_bucket": "serbisyokwela.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994306466136:android:eb4c7e52a24067cb2cc52d",
+        "android_client_info": {
+          "package_name": "com.serbisyokwela.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLEfb7nQrIGKmU9RJPqx9tMkenaryTQ6c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
